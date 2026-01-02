@@ -1,2 +1,6 @@
 # Excel-Projects
-excel-data-analysis-projects
+/sales-analysis
+  ├── dataset.xlsx
+  ├── analysis.xlsx
+  ├── README.md
+
